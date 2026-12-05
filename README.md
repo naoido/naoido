@@ -6,9 +6,9 @@ Hi, I'm probably a programmer.
 - [2024.11.24 Hack'z - Loveca Cup 🏆 Progate Award](https://topaz.dev/projects/575f49eb3bc26cf370b1)
 - [2024.12.15 Hack'z - Ankylo Cup 🏆 MVP](https://topaz.dev/projects/a939290be6545eff5895)
 
-# Skils 👻
+# Skills 👻
 <h3>❤️ Favorite</h3>
-<a herf="https://skillicons.dev">
+<a href="https://skillicons.dev">
     <img width=600 src="https://skillicons.dev/icons?i=java,kotlin,go,typescript,k8s,python,flutter,dart,lua,terraform,aws,cloudflare,git,github,figma,grafana,ansible&perline=6&theme=light">
 </a>
 
@@ -24,9 +24,9 @@ Hi, I'm probably a programmer.
 # Status 📈
 <a href="https://github.com/naoido">
     <p>
-        <img height=200 align="center" src="https://git-hub-readme-stats.vercel.app/api?username=naoido&show_icons=true&count_private=true"/>
-        <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naoido&show_icons=true&count_private=true&hide=css,html,vue,scss,ejs&langs_count=6"/>
+        <img height=200 align="center" src="./profile/stats.svg"/>
+        <img height=200 align="center" src="./profile/top-langs.svg"/>
     </p>
 </a>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=naoido)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-repo.vercel.app/?username=naoido)](https://github.com/ryo-ma/github-profile-trophy)
